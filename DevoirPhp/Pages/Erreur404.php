@@ -1,0 +1,5 @@
+<div class="alert alert-danger">
+    <h2>
+        Erreur 404 ? Cette page n'existe pas !    
+    </h2>
+</div>
