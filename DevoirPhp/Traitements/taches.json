@@ -1,34 +1,27 @@
-[
-  {
-    "id": 1,
-    "titre": "Préparer le rapport",
-    "description": "Rédiger le rapport de projet pour le cours de PHP",
-    "statut": "en cours",
-    "priorite": "haute",
-    "date_echeance": "2026-02-10"
-  },
-  {
-    "id": 2,
-    "titre": "Réviser le cours de réseau",
-    "description": "Relire les chapitres sur TCP/IP et DHCP",
-    "statut": "en attente",
-    "priorite": "moyenne",
-    "date_echeance": "2026-02-12"
-  },
-  {
-    "id": 3,
-    "titre": "Finaliser mini-projet PHP",
-    "description": "Corriger les erreurs et ajouter la recherche par mot-clé",
-    "statut": "terminée",
-    "priorite": "haute",
-    "date_echeance": "2026-01-30"
-  },
-  {
-    "id": 4,
-    "titre": "Préparer présentation orale",
-    "description": "Créer les slides pour la soutenance",
-    "statut": "en cours",
-    "priorite": "basse",
-    "date_echeance": "2026-02-15"
-  }
-]
+{
+    "0": {
+        "id": 1,
+        "titre": "Pr\u00e9parer le rapport",
+        "description": "R\u00e9diger le rapport de projet pour le cours de PHP",
+        "statut": "en cours",
+        "priorite": "haute",
+        "date_echeance": "2026-02-10"
+    },
+    "2": {
+        "id": 3,
+        "titre": "Finaliser mini-projet PHP",
+        "description": "Corriger les erreurs et ajouter la recherche par mot-cl\u00e9",
+        "statut": "termin\u00e9e",
+        "priorite": "haute",
+        "date_echeance": "2026-01-30"
+    },
+    "3": {
+        "id": 1770164357,
+        "titre": "Appel",
+        "description": "Faire l'appel",
+        "priorite": "basse",
+        "statut": "en cours",
+        "date_creation": "2026-02-04",
+        "date_echeance": "2026-02-03"
+    }
+}

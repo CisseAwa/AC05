@@ -13,6 +13,18 @@ function addtask($titre,$description,$priorite,$statut,$date_creation,$date_limi
     return $stmt->execute([$titre,$description,$priorite,$statut,$date_creation,$date_limite,$responsable]);
 
 }
+function statutStyle($statut) {
+    switch ($statut) {
+        case "à faire":
+            return ["color" => "red", "icon" => "📝"];
+        case "en cours":
+            return ["color" => "orange", "icon" => "⏳"];
+        case "terminée":
+            return ["color" => "green", "icon" => "✅"];
+        default:
+            return ["color" => "black", "icon" => "❔"];
+    }
+}
 
 
 ?>
