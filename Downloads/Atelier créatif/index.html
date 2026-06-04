@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Alex Moreau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor personnalisé -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">AM</div>
+    <ul class="nav-links">
+      <li><a href="#about" data-text="À Propos">À Propos</a></li>
+      <li><a href="#work" data-text="Projets">Projets</a></li>
+      <li><a href="#skills" data-text="Compétences">Compétences</a></li>
+      <li><a href="#contact" data-text="Contact">Contact</a></li>
+    </ul>
+    <button class="nav-menu" id="navMenu" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grain"></div>
+      <div class="hero-circle c1"></div>
+      <div class="hero-circle c2"></div>
+      <div class="hero-circle c3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label reveal">Développeur & Designer</p>
+      <h1 class="hero-title reveal">
+        <span class="line">Alex</span>
+        <span class="line italic">Moreau</span>
+      </h1>
+      <p class="hero-desc reveal">
+        Je crée des expériences numériques qui marient <em>esthétique raffinée</em> et <em>performance technique</em>.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn-ghost">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Défiler</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-counter">
+      <span class="counter-num" data-target="24">0</span>
+      <span class="counter-label">Projets livrés</span>
+    </div>
+  </section>
+
+  <!-- À Propos -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">01</span>
+        <h2 class="section-title">À Propos</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-frame">
+            <div class="photo-inner">
+              <div class="photo-initials">AM</div>
+            </div>
+            <div class="photo-border"></div>
+          </div>
+          <div class="about-tag">
+            <span class="tag-dot"></span>
+            Disponible pour projets
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-lead reveal">
+            Passionné par l'intersection du design et du code, je donne vie à des interfaces qui inspirent et fonctionnent.
+          </p>
+          <p class="about-body reveal">
+            Avec plus de 5 ans d'expérience, j'accompagne startups et agences dans la création de produits digitaux mémorables. Mon approche allie rigueur technique et sensibilité artistique pour livrer des expériences utilisateur exceptionnelles.
+          </p>
+          <div class="about-stats reveal">
+            <div class="stat">
+              <span class="stat-num" data-target="5">0</span><span>+</span>
+              <p>Années d'exp.</p>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="48">0</span><span>+</span>
+              <p>Clients satisfaits</p>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="12">0</span><span>+</span>
+              <p>Awards</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Projets Sélectionnés</h2>
+      </div>
+    </div>
+    <div class="projects-list">
+
+      <article class="project reveal" data-index="01">
+        <div class="project-info">
+          <span class="project-cat">Design System · Web App</span>
+          <h3 class="project-title">Lumière Studio</h3>
+          <p class="project-desc">Refonte complète d'une plateforme créative SaaS — identité visuelle, design system et développement front-end.</p>
+          <div class="project-tags">
+            <span>Figma</span><span>React</span><span>TypeScript</span>
+          </div>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </div>
+        <div class="project-visual pv1">
+          <div class="project-num">01</div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-index="02">
+        <div class="project-info">
+          <span class="project-cat">E-commerce · Branding</span>
+          <h3 class="project-title">Volta Shop</h3>
+          <p class="project-desc">Boutique en ligne haut de gamme pour une marque d'accessoires tech — expérience d'achat immersive et animations fluides.</p>
+          <div class="project-tags">
+            <span>Next.js</span><span>GSAP</span><span>Stripe</span>
+          </div>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </div>
+        <div class="project-visual pv2">
+          <div class="project-num">02</div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-index="03">
+        <div class="project-info">
+          <span class="project-cat">Dashboard · Data Viz</span>
+          <h3 class="project-title">Apex Analytics</h3>
+          <p class="project-desc">Interface de visualisation de données financières en temps réel — graphiques interactifs et architecture modulaire.</p>
+          <div class="project-tags">
+            <span>Vue.js</span><span>D3.js</span><span>Node.js</span>
+          </div>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </div>
+        <div class="project-visual pv3">
+          <div class="project-num">03</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Compétences</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h4 class="skill-group-title">Design</h4>
+          <ul class="skill-list">
+            <li><span>Figma</span><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></li>
+            <li><span>Adobe Suite</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></li>
+            <li><span>Prototypage</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></li>
+            <li><span>Motion Design</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h4 class="skill-group-title">Développement</h4>
+          <ul class="skill-list">
+            <li><span>HTML / CSS</span><div class="skill-bar"><div class="skill-fill" data-width="98"></div></div></li>
+            <li><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></li>
+            <li><span>React / Next.js</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></li>
+            <li><span>Node.js</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h4 class="skill-group-title">Outils & Méthodes</h4>
+          <ul class="skill-list">
+            <li><span>Git / GitHub</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></li>
+            <li><span>Agile / Scrum</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></li>
+            <li><span>Tests & QA</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></li>
+            <li><span>SEO</span><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Contact</h2>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-left reveal">
+          <p class="contact-tagline">Travaillons<br /><em>ensemble</em></p>
+          <div class="contact-details">
+            <a href="mailto:alex@moreau.dev" class="contact-item">
+              <span class="contact-icon">✉</span>alex@moreau.dev
+            </a>
+            <a href="tel:+33612345678" class="contact-item">
+              <span class="contact-icon">✆</span>+33 6 12 34 56 78
+            </a>
+            <div class="contact-socials">
+              <a href="#" class="social-link">GitHub</a>
+              <a href="#" class="social-link">LinkedIn</a>
+              <a href="#" class="social-link">Dribbble</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" placeholder="Jean Dupont" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jean@exemple.fr" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" name="subject" placeholder="Projet web, collaboration..." />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Décrivez votre projet..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">
+            <span class="btn-text">Envoyer le message</span>
+            <span class="btn-loading" hidden>Envoi...</span>
+          </button>
+          <div class="form-success" id="formSuccess" hidden>
+            Message envoyé avec succès ✓
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2025 Alex Moreau — Tous droits réservés</p>
+      <p class="footer-made">Conçu & développé avec soin</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
